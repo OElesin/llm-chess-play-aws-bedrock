@@ -11,6 +11,18 @@ A modern chess application where you can play against any available LLM in your 
 - 🎨 Modern, responsive UI with drag-and-drop chess board
 - ⚡ Real-time game state management
 
+## Screenshots
+
+### Game Setup Screen
+Choose your game mode and select AI models for each player:
+
+![Game Setup](img/img01.png)
+
+### Active Chess Game
+Watch AI models play against each other or play against an AI yourself:
+
+![Active Game](img/img02.png)
+
 ## Prerequisites
 
 1. **AWS Account** with access to Amazon Bedrock
