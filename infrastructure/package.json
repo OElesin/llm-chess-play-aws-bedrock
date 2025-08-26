@@ -1,0 +1,36 @@
+{
+  "name": "llm-chess-infrastructure",
+  "version": "1.0.0",
+  "description": "AWS CDK v2 infrastructure for LLM Chess Game",
+  "main": "lib/app.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "cdk": "cdk",
+    "deploy": "./scripts/deploy.sh",
+    "destroy": "./scripts/destroy.sh",
+    "build-and-push": "./scripts/build-and-push.sh",
+    "diff": "cdk diff",
+    "synth": "cdk synth",
+    "bootstrap": "cdk bootstrap",
+    "deploy-quick": "cdk deploy --all",
+    "destroy-quick": "cdk destroy --all",
+    "destroy-safe": "./scripts/destroy.sh",
+    "destroy-no-backup": "SKIP_BACKUP=true ./scripts/destroy.sh",
+    "setup-cost-monitoring": "./scripts/setup-cost-monitoring.sh",
+    "cleanup-cost-monitoring": "./scripts/cleanup-cost-monitoring.sh",
+    "validate": "./scripts/validate-deployment.sh"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.5",
+    "@types/node": "20.6.3",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "~5.2.2"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.100.0",
+    "constructs": "^10.0.0"
+  }
+}
